@@ -1,124 +1,69 @@
 <div align="center">
 
-<!-- ══ HEADER WAVE (atas boxing) — orange ══ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=150&section=header&text=PayPay&fontSize=52&fontAlignY=42&fontColor=ffffff&animation=fadeIn&desc=just+figuring+it+out+%E2%80%94+one+line+at+a+time&descAlignY=62&descSize=13&descColor=ffccaa" width="100%"/>
+<!-- Stickman fight: digambar oleh tools/stickfight.py, otomatis ikut tema gelap/terang -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fight-dark.gif">
+  <img src="assets/fight-light.gif" width="100%" alt="PayPay: two stickmen fighting on top of a contribution graph, knocking its squares and the letters loose">
+</picture>
 
-<!-- TYPING -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=26&duration=2800&pause=800&color=FF6B35&center=true&vCenter=true&repeat=true&width=500&lines=PayPay+%2F+Payer-Lmao;Gamer+%26+Night+Owl;Music+Enjoyer;Learning+to+Code;Active+at+3AM;Just+Vibing+Out+Here" alt="Typing SVG"/>
-</a>
+<a href="https://payer-lmao.github.io/about-me"><img src="https://readme-typing-svg.demolab.com?font=VT323&size=26&duration=2800&pause=800&color=FF6B35&center=true&vCenter=true&repeat=true&width=500&height=40&lines=just+figuring+it+out;one+line+at+a+time;Gamer+%26+Night+Owl;Music+Enjoyer;Learning+to+Code;Active+at+3AM" alt="just figuring it out, one line at a time"></a>
 
-<br/>
-
-<!-- BADGES — orange -->
-![Profile Views](https://komarev.com/ghpvc/?username=Payer-Lmao&style=for-the-badge&color=ff6b35&label=VISITORS)
-&nbsp;
-[![GitHub followers](https://img.shields.io/github/followers/Payer-Lmao?style=for-the-badge&color=ff6b35&labelColor=1a1a1a&label=FOLLOWERS)](https://github.com/Payer-Lmao)
-
-<br/><br/>
-
-<!-- ══ BOTTOM WAVE (bawah boxing) — orange ══ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=80&section=footer&reversal=true" width="100%"/>
-
-<!-- BOXING GIF — Ippo -->
-<img src="https://media1.tenor.com/m/xy9lakHibfAAAAAC/stickmen-fight.gif"/>
-
-<!-- ══ TOP WAVE (atas stats section) — orange ══ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=80&section=header&reversal=true" width="100%"/>
+[![Website](https://img.shields.io/badge/Website-ff6b35?style=for-the-badge&logo=githubpages&logoColor=white)](https://payer-lmao.github.io/about-me)
+[![Instagram](https://img.shields.io/badge/Instagram-21262d?style=for-the-badge&logo=instagram&logoColor=ff6b35)](https://www.instagram.com/fireslayerd_/)
+[![X](https://img.shields.io/badge/Twitter-21262d?style=for-the-badge&logo=x&logoColor=ff6b35)](https://x.com/P4yP4yy)
+[![Spotify](https://img.shields.io/badge/Spotify-21262d?style=for-the-badge&logo=spotify&logoColor=ff6b35)](https://open.spotify.com/user/31xujh6wnflh7pbmpqzdkk2b2stm)
 
 </div>
 
----
+## About me
 
-<div align="center">
+```yaml
+name:     PayPay
+handle:   Payer-Lmao
+status:   just vibing out here
+online:   mostly around 3AM
+learning: to code, Python is next
+off-duty: games and music
+```
+
+## Skills & tools
+
+![HTML5](https://img.shields.io/badge/HTML5-21262d?style=for-the-badge&logo=html5&logoColor=ff6b35)
+![CSS3](https://img.shields.io/badge/CSS3-21262d?style=for-the-badge&logo=css&logoColor=ff6b35)
+![JavaScript](https://img.shields.io/badge/JavaScript-21262d?style=for-the-badge&logo=javascript&logoColor=ff6b35)
+![Git](https://img.shields.io/badge/Git-21262d?style=for-the-badge&logo=git&logoColor=ff6b35)
+![GitHub](https://img.shields.io/badge/GitHub-21262d?style=for-the-badge&logo=github&logoColor=ff6b35)
+![VS Code](https://img.shields.io/badge/VS_Code-21262d?style=for-the-badge&logoColor=ff6b35)
+![Python, coming soon](https://img.shields.io/badge/Python-coming_soon-ff6b35?style=for-the-badge&logo=python&logoColor=ff6b35&labelColor=21262d)
 
 ## Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=Payer-Lmao&show_icons=true&theme=radical&hide_border=true&bg_color=0d0d0d&title_color=fe428e&icon_color=a9fef7&text_color=ffffff&ring_color=fe428e&border_radius=12" height="165"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Payer-Lmao&layout=compact&theme=radical&hide_border=true&bg_color=0d0d0d&title_color=fe428e&text_color=ffffff&border_radius=12&langs_count=6" height="165"/>
+<div align="center">
 
-<br/><br/>
+<img src="https://github-readme-stats.vercel.app/api?username=Payer-Lmao&show_icons=true&hide_border=true&bg_color=161b22&title_color=ff6b35&icon_color=ff6b35&text_color=e6edf3&ring_color=ff6b35&border_radius=10" height="165" alt="GitHub stats">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Payer-Lmao&layout=compact&hide_border=true&bg_color=161b22&title_color=ff6b35&text_color=e6edf3&border_radius=10&langs_count=6" height="165" alt="Top languages">
 
-<img src="https://streak-stats.demolab.com/?user=Payer-Lmao&theme=radical&hide_border=true&background=0d0d0d&ring=fe428e&fire=fe428e&currStreakLabel=fe428e&sideLabels=ffffff&border_radius=12" width="480"/>
+<img src="https://streak-stats.demolab.com/?user=Payer-Lmao&hide_border=true&background=161b22&ring=ff6b35&fire=ff6b35&currStreakLabel=ff6b35&currStreakNum=e6edf3&sideNums=e6edf3&sideLabels=e6edf3&dates=8b949e&stroke=30363d&border_radius=10" width="480" alt="Contribution streak">
 
 </div>
 
----
+## On repeat
+
+| Artist | Mood |
+| :-- | :-- |
+| **Sal Priadi** | emotional at 2am |
+| **Benadya** | soft & dreamy |
+| **Wave to Earth** | chill indie |
+| **Hindia** | introspective |
+| **Cigarettes After Sex** | slow & cinematic |
+| **Cry** | melancholic |
 
 <div align="center">
+<br>
 
-## Skills & Tools
+![Visitors](https://komarev.com/ghpvc/?username=Payer-Lmao&style=for-the-badge&color=ff6b35&label=VISITORS)
+[![Followers](https://img.shields.io/github/followers/Payer-Lmao?style=for-the-badge&color=ff6b35&labelColor=21262d&label=FOLLOWERS)](https://github.com/Payer-Lmao)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Python](https://img.shields.io/badge/Python-coming_soon-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-</div>
-
----
-
-<div align="center">
-
-## What I've Been Listening To
-
-<table>
-  <tr>
-    <td align="center" width="130">
-      ♪<br/>
-      <b>Sal Priadi</b><br/>
-      <sub>emotional at 2am</sub>
-    </td>
-    <td align="center" width="130">
-      ♪<br/>
-      <b>Benadya</b><br/>
-      <sub>soft & dreamy</sub>
-    </td>
-    <td align="center" width="130">
-      ♪<br/>
-      <b>Wave to Earth</b><br/>
-      <sub>chill indie</sub>
-    </td>
-    <td align="center" width="130">
-      ♪<br/>
-      <b>Hindia</b><br/>
-      <sub>introspective</sub>
-    </td>
-    <td align="center" width="130">
-      ♪<br/>
-      <b>Cigarettes After Sex</b><br/>
-      <sub>slow & cinematic</sub>
-    </td>
-    <td align="center" width="130">
-      ♪<br/>
-      <b>Cry</b><br/>
-      <sub>melancholic</sub>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<div align="center">
-
-## Find Me
-
-[![Website](https://img.shields.io/badge/Website-payer--lmao.github.io-181717?style=for-the-badge&logo=github&logoColor=white)](https://payer-lmao.github.io/about-me)
-[![Instagram](https://img.shields.io/badge/Instagram-@fireslayerd__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fireslayerd_/)
-[![Twitter](https://img.shields.io/badge/Twitter-@P4yP4yy-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/P4yP4yy)
-[![Spotify](https://img.shields.io/badge/Spotify-Payer-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31xujh6wnflh7pbmpqzdkk2b2stm)
-
-<br/>
-
-<!-- ══ BOTTOM WAVE (bawah stats section) — orange ══ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=100&section=footer&animation=fadeIn" width="100%"/>
-
-*© 2026 PayPay · made with curiosity*
+<sub>© 2026 PayPay · made with curiosity</sub>
 
 </div>
