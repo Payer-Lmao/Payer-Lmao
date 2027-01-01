@@ -242,14 +242,14 @@ def trail(d, track, spec, t, col, bg):
     for t0, t1, limb in spec:
         if not t0 <= t <= t1 + .1:
             continue
-        n, span = 12, .13
+        n, span = 16, .18
         for i in range(n):
             u0, u1 = t - span * (1 - i / n), t - span * (1 - (i + 1) / n)
             u0, u1 = clamp(u0, t0, t1), clamp(u1, t0, t1)
             if u1 - u0 < 1e-4:
                 continue
             k = (i + 1) / n
-            capsule(d, [skeleton(track, u0)[limb], skeleton(track, u1)[limb]], 2 + 9 * k, mix(bg, col, .08 + .42 * k))
+            capsule(d, [skeleton(track, u0)[limb], skeleton(track, u1)[limb]], 2 + 15 * k, mix(bg, col, .1 + .55 * k))
 
 
 # ---------------------------------------------------------------- profile furniture
