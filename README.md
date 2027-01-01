@@ -21,7 +21,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=80&section=footer&reversal=true" width="100%"/>
 
 <!-- BOXING GIF — Ippo -->
-<img src="https://media1.tenor.com/m/TYNpGhXizs0AAAAC/wrecksmgee-hajime.gif"/>
+<img src="https://media1.tenor.com/m/xy9lakHibfAAAAAC/stickmen-fight.gif"/>
 
 <!-- ══ TOP WAVE (atas stats section) — orange ══ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=80&section=header&reversal=true" width="100%"/>
